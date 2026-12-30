@@ -348,3 +348,18 @@ translations:
   BGM_VOLUME: Volume da Música de Fundo
   DEF_BGM_PATH: Música do Tema Padrão
   DEF_BGM_PATH_HINT: Defina um caminho para transmitir a música para o tema interno.
+  HINT_OSD_SETTINGS_LNG: Força uma configuração de idioma personalizada
+  OSD_SETTINGS_TVASPECT: Tamanho da Tela
+  FULL_SCREEN: Tela Cheia
+  OSD_SETTINGS_VMODE: Modo de Vídeo
+  SYSTEM_DEFAULT: Padrão do Sistema
+  HIGH: Alta
+  LOW: Baixa
+  XSENSITIVITY: Sensibilidade do Eixo X do Analógico
+  YSENSITIVITY: Sensibilidade do Eixo Y do Analógico
+  FILE_COUNT: 'Arquivos encontrados: %i'
+  CHEAT_SELECTION: Seleção de Trapaças
+  HDD_HINT: Só um HDD é permitido; ao ativar, o APA ou o GPT fica bloqueado.
+  PARENLOCK_GAME: Bloqueio Parental
+  PARENLOCK_GAME_HINT: Exige a senha do bloqueio parental para iniciar este jogo.
+  PARENLOCK_GAME_NO_PASSWORD: Sem senha do bloqueio parental, este jogo não fica bloqueado.
